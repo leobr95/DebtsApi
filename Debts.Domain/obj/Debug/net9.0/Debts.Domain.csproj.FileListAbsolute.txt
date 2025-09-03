@@ -1,0 +1,11 @@
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/bin/Debug/net9.0/Debts.Domain.deps.json
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/bin/Debug/net9.0/Debts.Domain.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/bin/Debug/net9.0/Debts.Domain.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.AssemblyInfoInputs.cache
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.AssemblyInfo.cs
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.csproj.CoreCompileInputs.cache
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/refint/Debts.Domain.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/Debts.Domain.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Domain/obj/Debug/net9.0/ref/Debts.Domain.dll

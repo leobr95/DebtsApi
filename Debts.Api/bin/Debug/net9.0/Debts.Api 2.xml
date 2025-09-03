@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Debts.Api</name>
+    </assembly>
+    <members>
+        <member name="T:Debts.Api.Controllers.DebtsController">
+            <summary>
+            Endpoints para gestionar deudas del usuario (seguras por JWT).
+            </summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.#ctor(Debts.Application.Interfaces.IDebtService,Microsoft.Extensions.Caching.Distributed.IDistributedCache,CsvHelper.Configuration.CsvConfiguration)">
+            <summary>
+            Endpoints para gestionar deudas del usuario (seguras por JWT).
+            </summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.GetByUser(System.Guid,System.Nullable{Debts.Domain.Entities.DebtStatus},System.Threading.CancellationToken)">
+            <summary>Lista las deudas de un usuario con filtro opcional por estado.</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.GetById(System.Int64,System.Threading.CancellationToken)">
+            <summary>Obtiene una deuda por Id.</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.Create(Debts.Application.DTOs.DebtCreateDto,System.Threading.CancellationToken)">
+            <summary>Crea una deuda para el usuario autenticado.</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.Update(System.Int64,Debts.Application.DTOs.DebtUpdateDto,System.Threading.CancellationToken)">
+            <summary>Actualiza una deuda (no permitido si está Paid).</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.Delete(System.Int64,System.Threading.CancellationToken)">
+            <summary>Elimina una deuda.</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.MarkPaid(System.Int64,System.Threading.CancellationToken)">
+            <summary>Marca una deuda como pagada (Paid).</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.GetSummary(System.Guid,System.Threading.CancellationToken)">
+            <summary>Devuelve agregados: total pagado y saldo pendiente.</summary>
+        </member>
+        <member name="M:Debts.Api.Controllers.DebtsController.Export(System.Guid,System.String,System.Nullable{Debts.Domain.Entities.DebtStatus},System.Threading.CancellationToken)">
+            <summary>Exporta deudas en CSV (por defecto) o JSON.</summary>
+        </member>
+    </members>
+</doc>

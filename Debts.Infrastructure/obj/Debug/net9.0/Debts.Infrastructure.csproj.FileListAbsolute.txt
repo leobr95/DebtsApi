@@ -1,0 +1,17 @@
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.csproj.AssemblyReference.cache
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.AssemblyInfoInputs.cache
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.AssemblyInfo.cs
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Infrastructure.deps.json
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Infrastructure.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Infrastructure.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Application.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Domain.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Domain.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/bin/Debug/net9.0/Debts.Application.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.In.49AAE070.Up2Date
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/refint/Debts.Infrastructure.dll
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/Debts.Infrastructure.pdb
+/Users/lburbano/Documents/DoubleVPartners/DebsApi/Debts.Infrastructure/obj/Debug/net9.0/ref/Debts.Infrastructure.dll
